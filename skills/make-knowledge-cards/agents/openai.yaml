@@ -1,0 +1,7 @@
+interface:
+  display_name: "知识卡片生成器"
+  short_description: "把文章转换成 5~8 张结构化知识卡片"
+  default_prompt: "Use $make-knowledge-cards to convert the following article into knowledge cards"
+
+policy:
+  allow_implicit_invocation: true
